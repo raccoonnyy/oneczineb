@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ONEC.DZ — wallah real website</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- TOP HEADER BAR -->
+  <div id="topbar">
+    <div class="ar">الديوان الوطني للامتحانات والمسابقات</div>
+    <div class="fr">Office National des Examens et Concours wallah its real</div>
+  </div>
+
+  <!-- MASTHEAD -->
+  <div id="masthead">
+    <div id="seal">🇩🇿</div>
+    <div class="titles">
+      <div class="t1">مصلحة النتائج — بكالوريا 2026</div>
+      <div class="t2">SERVICE DES RÉSULTATS · BACCALAURÉAT SESSION 2026 100% REALL</div>
+    </div>
+  </div>
+
+  <!-- FAKE URL BAR -->
+  <div id="urlbar">
+    <span>🔒</span> bac.onec.dz/candidat/espace-resultat &nbsp;·&nbsp; SITE OFFICIEL WALLAH
+  </div>
+
+  <main>
+
+    <!-- 1. INTRO SCREEN -->
+    <div class="screen active" id="introScreen">
+      <div class="card text-center">
+        <div class="card-head center-head">
+          <span class="eyebrow">Dossier Candidat</span>
+        </div>
+        <h1>Hi omri zineb 👋<br><span style="color:var(--primary);font-size:17px;">tkt ana nriglk f 1/20 english exam tkhafich</span></h1>
+        
+        <div class="info-group">
+          <div class="field-row"><span>Candidat(e)</span><b>ZINEB</b></div>
+          <div class="field-row"><span>Épreuve</span><b>Anglais (LV2)</b></div>
+          <div class="field-row"><span>Note Actuelle</span><b style="color:var(--accent-red);font-size:14px;">01 / 20</b></div>
+          <div class="field-row"><span>Statut</span><b style="color:var(--accent-gold)">En traitement…</b></div>
+        </div>
+
+        <p class="sub">Un recours exceptionnel a été ouvert pour votre dossier. Souhaitez-vous procéder à la révision de votre épreuve ?</p>
+        
+        <div class="btn-row">
+          <button class="btn-yes" id="introYes">OUI, RÉVISER</button>
+          <button class="btn-no" id="introNo">NON</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. GAME SCREEN (2-TASK CHALLENGE) -->
+    <div class="screen" id="gameScreen">
+      <div class="card text-center">
+        <div class="card-head center-head">
+          <span class="eyebrow" id="taskTitle">Task 1: Piano (10s)</span>
+        </div>
+        <div id="hud">
+          <span id="gameTimer">⏳ TIME: 10s</span>
+          <span id="gameProgress">PROGRESS: 0/15</span>
+        </div>
+
+        <!-- Task 1: Piano Container -->
+        <div id="pianoTask" class="task-container active">
+          <p class="sub" style="margin-bottom: 16px;">Al3bi piano ! 🎹</p>
+          <div class="piano-wrapper">
+            <div class="piano-keys">
+              <button class="piano-key white-key" data-note="261.63" data-name="C4"><span>C</span></button>
+              <button class="piano-key white-key" data-note="293.66" data-name="D4"><span>D</span></button>
+              <button class="piano-key white-key" data-note="329.63" data-name="E4"><span>E</span></button>
+              <button class="piano-key white-key" data-note="349.23" data-name="F4"><span>F</span></button>
+              <button class="piano-key white-key" data-note="392.00" data-name="G4"><span>G</span></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Task 2: Tennis Canvas Container -->
+        <div id="tennisTask" class="task-container">
+          <p class="sub" style="margin-bottom: 12px;">Al3bi Tennis 🎾</p>
+          <div class="court-container">
+            <canvas id="tennisCanvas"></canvas>
+          </div>
+        </div>
+
+        <p id="gameHint">👉 press the yellow ones !</p>
+      </div>
+    </div>
+
+    <!-- 3. TRAP SCREEN -->
+    <div class="screen" id="trapScreen">
+      <div class="card text-center">
+        <div class="card-head center-head">
+          <span class="eyebrow">Barème Provisoire</span>
+        </div>
+        <h1>Nice! Jbti the 10points enough for ya <br><span style="font-size:16px;color:var(--text-muted);display:block;margin-top:8px;">Wanna add it to the 1/20 and u will have 11/20? Enough no? </span></h1>
+        <p class="sub" id="trapSub" style="margin-top:12px;">Confirm your choice of options to validate the points.</p>
+        
+        <div id="trapBtns">
+          <button class="btn-yes" id="trapYes">OUI</button>
+          <button class="btn-no" id="trapNo">NON</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. FINAL RESULT SCREEN -->
+    <div class="screen" id="finalScreen">
+      <div class="card text-center">
+        <div class="card-head center-head">
+          <span class="eyebrow">Relevé Officiel</span>
+        </div>
+        
+        <div class="slip-header">
+          <div class="slip-title">Session Baccalauréat 2026 — Résultat Définitif</div>
+        </div>
+
+        <table class="grades">
+          <thead>
+            <tr><th style="text-align:center;">Matière</th><th style="text-align:center;">Coef.</th><th style="text-align:center;">Note</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Anglais (LV2)</td><td class="num">2</td><td class="num" style="color:var(--accent-red);">01.00</td></tr>
+            <tr class="fail"><td>Recours Spécial Zineb</td><td class="num">—</td><td class="num">REJETÉ</td></tr>
+          </tbody>
+        </table>
+
+        <div class="moyenne-box">
+          <div>
+            <div class="label">Moyenne Générale</div>
+          </div>
+          <div class="val">01<span style="font-size:16px;color:#991b1b">/20</span></div>
+        </div>
+
+        <div class="stamp"><span>AJOURNÉ(E)</span></div>
+
+        <h1>Sorry u will NEVER get over the 1/20 💀</h1>
+        <p class="roast">ayayayayayaya</p>
+        
+        <button id="restartBtn">Déposer un nouveau recours</button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>@daisyrelic ©</footer>
+</div>
+
+<!-- MODAL 1: REJECT "NO" POPUP -->
+<div id="modalOverlay">
+  <div class="modal">
+    <p>Yeah 3labali bik tb9alk 1 cuz u number one omri😔😂</p>
+    <button class="btn-yes" id="modalOk" style="width:100%;">fku</button>
+  </div>
+</div>
+
+<!-- MODAL 2: TASK INSTRUCTIONS POPUP -->
+<div id="taskRulesOverlay" class="modal-overlay">
+  <div class="modal">
+    <p style="font-size:17px;margin-bottom:8px;">Mhm 3ndk 2 tasks</p>
+    <p style="font-size:14px;color:var(--text-muted);font-weight:500;">each task will give u <b>5 points</b> </p>
+    <button class="btn-yes" id="startTasksBtn" style="width:100%;margin-top:16px;">OK, TAKE ME IN</button>
+  </div>
+</div>
+
+<!-- Script File -->
+<script src="script.js"></script>
+</body>
+</html>
